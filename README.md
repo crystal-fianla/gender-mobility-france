@@ -4,8 +4,8 @@
 Capstone research project · Master 1 Economics, Data and Transition (EDT), CY Cergy Paris Université  
 Author: Paule Crystal FIANLA WETE
 
-📄 **Paper:** [paper/Gender_Mobility_France_FIANLA.pdf](paper/Gender_Mobility_France_FIANLA.pdf)  
-📓 **Notebook:** [gender_mobility_france.ipynb](gender_mobility_france.ipynb)
+ **Paper:** [paper/Gender_Mobility_France_FIANLA.pdf](paper/Gender_Mobility_France_FIANLA.pdf)  
+ **Notebook:** [gender_mobility_france.ipynb](gender_mobility_france.ipynb)
 
 ## Question
 Do men and women in France differ in how far they live from the département where they were born, and does this gap vary across cohorts, education levels and occupations? The project tests two competing views: the classical migration model (Sjaastad, 1962; Ravenstein, 1885), which predicts that women move shorter distances, and the convergence view (Olivetti & Petrongolo, 2016), which predicts that the gap shrinks as women catch up in education.
