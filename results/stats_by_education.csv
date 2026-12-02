@@ -1,0 +1,13 @@
+education,sex,mean_km,median_km,std_km,pct_no_move,N_weighted
+No diploma,Men,90.3,0.0,175.8,62.4,443441.0
+No diploma,Women,91.1,0.0,176.6,62.3,434686.0
+Middle school,Men,94.0,0.0,181.8,62.1,572548.0
+Middle school,Women,95.5,0.0,182.4,61.5,570535.0
+CAP / BEP,Men,112.1,0.0,196.2,57.5,783806.0
+CAP / BEP,Women,105.1,0.0,190.2,59.2,1174413.0
+Baccalauréat,Men,108.0,0.0,191.7,58.2,4277024.0
+Baccalauréat,Women,115.3,0.0,197.0,55.9,4012101.0
+Bac+2,Men,119.1,0.0,199.0,54.6,739720.0
+Bac+2,Women,123.2,0.0,202.1,53.0,666615.0
+Bac+3 or more,Men,174.6,75.3,219.9,37.1,3168675.0
+Bac+3 or more,Women,163.0,64.0,216.2,39.8,3727314.0
